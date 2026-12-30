@@ -1,0 +1,17 @@
+# Java
+*.class
+
+# Maven
+target/
+
+# Spring Boot configuration
+application.properties
+
+# IDE files
+.settings/
+.project
+.classpath
+
+# OS files
+.DS_Store
+Thumbs.db
